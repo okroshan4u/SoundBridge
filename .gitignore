@@ -1,0 +1,23 @@
+
+venv/
+__pycache__/
+*.pyc
+
+# Python build files
+build/
+dist/
+*.spec
+
+# Android build files
+.gradle/
+**/build/
+local.properties
+
+# IDE files
+.idea/
+.vscode/
+
+# Sensitive files
+.env
+*.jks
+*.keystore
